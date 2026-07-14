@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-14T05:55:39Z",
+  "_captured_run_id": "r_8990c1dbf42749a98f637da6e78e0691",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote ORIGINA.SOLICITUD (15 rows, 2 columns).",
+    "Table WORK.MONTO_SOLIC created.",
+    "PROC PRINT data=WORK.PCTL_MS",
+    "Table WORK.RA_SQL_MONTO_SOLIC created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

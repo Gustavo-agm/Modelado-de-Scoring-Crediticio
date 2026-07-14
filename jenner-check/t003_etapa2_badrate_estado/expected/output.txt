@@ -1,0 +1,13 @@
+
+  Obs            estado  clientes  bads      por_bads
+-----  ----------------  --------  ----  ------------
+    1  DISTRITO_FEDERAL         5     2           0.4
+    2  JALISCO                  2     1           0.5
+    3  MEXICO                   3     1  0.3333333333
+
+  Obs            ESTADO  CLIENTES  BADS      POR_BADS
+-----  ----------------  --------  ----  ------------
+    1  DISTRITO_FEDERAL         5     2           0.4
+    2  JALISCO                  2     1           0.5
+    3  MEXICO                   3     1  0.3333333333
+

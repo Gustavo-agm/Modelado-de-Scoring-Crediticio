@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_etapa1_summary_sexo_estado",
+  "source_file": "Etapa_1_Analisis_de_datos.sas",
+  "source_blob_sha": "9e27c9afdd34cec9830d8901b22ca71c3f02fdbb",
+  "source_commit": "b41b9470dfc4c4d7443194c580892057f75c8bbd",
+  "notes": "Ejercicio 5 (R2SAS): INGRESO_TOTAL built in a DATA step, then PROC SUMMARY NWAY with CLASS SEXO ESTADO reporting N(CLIENTE) and MEAN(INGRESO_TOTAL). Verbatim; ORIGINA.DEMOGRAFICOS replaced by mock datalines. Added PROC PRINT of R2SAS to make the summary visible."
+}

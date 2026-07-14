@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_etapa3_univariate_veintiles",
+  "source_file": "Etapa_3_Preludio_analsis_univariado.sas",
+  "source_blob_sha": "0e6234b9723b489901468d5970d230f7db89b218",
+  "source_commit": "b41b9470dfc4c4d7443194c580892057f75c8bbd",
+  "notes": "Inciso a (Monto Solicitado): PROC UNIVARIATE with PCTLPTS 0..100 by 5 for the veintil cutoffs, then PROC SQL CASE binning with SUM(BAD)/COUNT per range. Verbatim SQL/CASE; ORIGINA tables replaced by mock datalines. Added OUT= to the UNIVARIATE OUTPUT and pointed PROC PRINT at it so the percentiles are visible (original printed a table never created)."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-14T05:55:39Z",
+  "_captured_run_id": "r_a32f3c493d5b4f0c8956311fa4b9af97",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote ORIGINA.DEMOGRAFICOS (10 rows, 5 columns).",
+    "Wrote WORK.TEMPORAL (10 rows, 4 columns).",
+    "PROC PRINT data=WORK.R2SAS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+
+  Obs  cliente            estado  sexo  fecha_nacimiento  ingreso_total  edad  appaterno_solic  apmaterno_solic  nombre_solic  estatus  bc_score  monto_solicitado
+-----  -------  ----------------  ----  ----------------  -------------  ----  ---------------  ---------------  ------------  -------  --------  ----------------
+    1        1  DISTRITO_FEDERAL  M           14/03/1985          12000    39  Garcia           Lopez            Gustavo       A             705             15000
+    2        4  DISTRITO_FEDERAL  M           09/01/1975          21000    49  Sanchez          Flores           Luis          A             815             25000
+    3        7  DISTRITO_FEDERAL  M           05/05/1983          16000    41  Gomez            Mendez           Pedro         A             733             18000
+

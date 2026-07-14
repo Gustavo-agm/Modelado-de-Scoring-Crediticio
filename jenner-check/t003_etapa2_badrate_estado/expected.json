@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-14T05:57:17Z",
+  "_captured_run_id": "r_c133c891e92f4f48a1ab2e8128477168",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote FLAG_G_B (10 rows, 2 columns).",
+    "Table RC_SQL_ESTADO created.",
+    "PROC PRINT data=WORK.RC_SAS_ESTADO"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

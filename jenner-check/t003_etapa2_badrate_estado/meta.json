@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_etapa2_badrate_estado",
+  "source_file": "Etapa_2_Cosntruccion_y_preparacion.sas",
+  "source_blob_sha": "23747e77fb118f686e71b13ef0241e5fe5bb1a01",
+  "source_commit": "b41b9470dfc4c4d7443194c580892057f75c8bbd",
+  "notes": "Inciso C (Estado): PROC SQL INNER JOIN of DEMOGRAFICOS+FLAG_G_B with SUM(BAD)/COUNT for the BAD rate, plus the parallel DATA MERGE + PROC SUMMARY. Verbatim logic; the two ORIGINA tables are inlined as mock datalines in script.sas so the script is self-contained (usable as the /v1/quick example). SQL and SAS outputs agree exactly."
+}

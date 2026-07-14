@@ -1,0 +1,9 @@
+
+  Obs  SEXO            ESTADO  CLIENTES  INGRESO_TOTAL_PROMEDIO
+-----  ----  ----------------  --------  ----------------------
+    1  F     DISTRITO_FEDERAL         2                    6650
+    2  F     JALISCO                  2                    9100
+    3  F     MEXICO                   1                    7400
+    4  M     DISTRITO_FEDERAL         3        15166.6666666667
+    5  M     MEXICO                   2                   16000
+

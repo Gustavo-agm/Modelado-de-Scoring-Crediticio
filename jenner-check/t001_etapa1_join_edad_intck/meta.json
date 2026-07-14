@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_etapa1_join_edad_intck",
+  "source_file": "Etapa_1_Analisis_de_datos.sas",
+  "source_blob_sha": "9e27c9afdd34cec9830d8901b22ca71c3f02fdbb",
+  "source_commit": "b41b9470dfc4c4d7443194c580892057f75c8bbd",
+  "notes": "Ejercicio 4 (T7SQL): five-table LEFT JOIN over ORIGINA with INTCK('YEAR',...) age and computed INGRESO_TOTAL, filtered to approved DF clients >24. Verbatim SQL; ORIGINA tables replaced by mock datalines matching the columns the query reads. 'DISTRITO FEDERAL' rendered as single-token DISTRITO_FEDERAL to match mock load, filter adjusted to same token."
+}
