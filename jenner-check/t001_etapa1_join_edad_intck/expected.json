@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-14T05:53:34Z",
+  "_captured_run_id": "r_cc63765a76e3471280da5afa6b9fa72c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote ORIGINA.DEMOGRAFICOS (8 rows, 7 columns).",
+    "Table WORK.T7SQL created.",
+    "PROC PRINT data=WORK.T7SQL"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,27 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T043649Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ORIGINA uses 1 concatenated paths.
+NOTE: DATA ORIGINA.DEMOGRAFICOS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote ORIGINA.DEMOGRAFICOS (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.TEMPORAL
+
+
+NOTE: Read 10 rows from ORIGINA.DEMOGRAFICOS.
+NOTE: Wrote WORK.TEMPORAL (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.R2SAS has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=WORK.R2SAS
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
